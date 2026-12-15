@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.title">Myntt · What matters, in any currency</title>
+<meta name="description" data-i18n-content="meta.description" content="Myntt follows your salary, your savings or your next trip and shows what each one is worth at today’s rate. For iPhone and Apple Watch.">
+<meta name="theme-color" content="#15171A">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://myntt.app/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://myntt.app/">
+<link rel="alternate" hreflang="en" href="https://myntt.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://myntt.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Myntt">
+<meta property="og:url" content="https://myntt.app/en/">
+<meta property="og:title" data-i18n-content="meta.title" content="Myntt · What matters, in any currency">
+<meta property="og:description" data-i18n-content="meta.description" content="Myntt follows your salary, your savings or your next trip and shows what each one is worth at today’s rate. For iPhone and Apple Watch.">
+<meta property="og:image" content="https://myntt.app/assets/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" data-i18n-content="meta.imageAlt" content="The Myntt app on iPhone, with tracked values in Brazilian reais.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315171A'/%3E%3Cpath d='M5 10h10v4h-3v9H8v-9H5zm12 0h10v4h-3v9h-4v-9h-3z' fill='%234DD1A5'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/ArchivoBlack-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=34">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="nav-mark" href="#top" aria-label="Myntt">
+    <svg viewBox="86 426 852 172" aria-hidden="true"><use href="#wordmark"/></svg>
+  </a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#how" data-i18n="nav.how">How it works</a>
+    <a href="#widgets" data-i18n="nav.widgets">Widgets</a>
+    <a href="#history" data-i18n="nav.history">History</a>
+    <a href="#scanner" data-i18n="nav.scanner">Camera</a>
+    <a href="#plans" data-i18n="nav.pro">Pro</a>
+  </nav>
+  <div class="nav-end">
+    <a class="lang" id="lang" href="/" hreflang="pt-BR" aria-label="Mudar para português" data-i18n-aria="lang.switch"><span data-i18n="lang.other">PT</span></a>
+    <a class="btn btn-small" href="#get" data-i18n="nav.get">Join the list</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="intro" id="intro">
+  <canvas class="paper" id="paper" aria-hidden="true"></canvas>
+  <div class="sticker hero-sticker" data-sticker="airplane" aria-hidden="true"></div>
+  <div class="wrap intro-grid">
+    <div class="intro-copy">
+      <div class="intro-step hero-copy">
+        <h1 data-i18n="hero.h1">What matters, in any currency</h1>
+        <p class="lede" data-i18n="hero.sub">Myntt follows your salary, your savings or your next trip and shows what each one is worth at today’s rate.</p>
+        <form class="wait" data-wait="hero" novalidate>
+          <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="sr" for="w1" data-i18n="wait.label">Your email</label>
+          <input id="w1" type="email" name="email" required autocomplete="email" placeholder="you@email.com" data-i18n-ph="wait.ph">
+          <button class="btn" type="submit" data-i18n="wait.cta">Tell me at launch</button>
+          <p class="wait-msg" role="status" data-i18n="wait.note">Myntt is coming soon to the App Store, for iPhone and Apple Watch.</p>
+        </form>
+      </div>
+      <div class="intro-step" id="how">
+        <h2 data-i18n="how.h2">Convert it, name it, follow it</h2>
+        <p class="lede" data-i18n="how.p">In the app, any conversion can become a tracked value. You give it a name, Myntt picks an icon for it and shows what it is worth with every new rate.</p>
+        <ul class="how-values">
+          <li><span class="vicon" data-vicon="airplane" aria-hidden="true"></span><span class="hv-name" data-i18n="how.v1">Europe trip</span><span class="hv-src" data-fx="s1"></span><span class="hv-out"><small>R$</small><span data-fx="v1"></span></span></li>
+          <li><span class="vicon" data-vicon="creditcard" aria-hidden="true"></span><span class="hv-name" data-i18n="how.v2">Salary</span><span class="hv-src" data-fx="s2"></span><span class="hv-out"><small>R$</small><span data-fx="v2"></span></span></li>
+          <li><span class="vicon" data-vicon="smartphone" aria-hidden="true"></span><span class="hv-name" data-i18n="how.v3">New iPhone</span><span class="hv-src" data-fx="s3"></span><span class="hv-out"><small>R$</small><span data-fx="v3"></span></span></li>
+        </ul>
+        <img class="phone only-narrow" data-shot="05-converter" src="/assets/en/05-converter.webp" width="660" height="1434" loading="lazy" alt="The Myntt converter with 250 US dollars in Brazilian reais" data-i18n-alt="alt.converter">
+      </div>
+      <div class="intro-step">
+        <p class="reveal" id="reveal" data-i18n="statement">Rates move every day. Myntt keeps the amounts that matter to you and shows what each one is worth today, in the app, in widgets and on your wrist.</p>
+        <img class="phone only-narrow" data-shot="02-detail" src="/assets/en/02-detail.webp" width="660" height="1434" loading="lazy" alt="A tracked value in Myntt, Europe trip, with its airplane icon drawn in the background" data-i18n-alt="alt.detail">
+      </div>
+    </div>
+    <div class="intro-stick">
+      <div class="phone intro-phone" id="intro-phone" data-3d="intro" data-screens data-step="0">
+        <!-- the device is written here, not built by app.js: moving the first screen after load would make it paint again and delay the LCP -->
+        <div class="device"><div class="glass">
+          <div class="screens">
+            <img class="s-home" data-shot="01-home" src="/assets/en/01-home.webp" width="660" height="1434" fetchpriority="high" alt="The Myntt home screen with three rates and the values tracked under each" data-i18n-alt="alt.home">
+            <img class="s-detail" data-shot="02-detail" src="/assets/en/02-detail.webp" width="660" height="1434" loading="lazy" alt="A tracked value in Myntt, Europe trip, with its airplane icon drawn in the background" data-i18n-alt="alt.detail">
+            <img class="s-conv" data-shot="05-converter" src="/assets/en/05-converter.webp" width="660" height="1434" loading="lazy" alt="The Myntt converter with 250 US dollars in Brazilian reais" data-i18n-alt="alt.converter">
+          </div>
+          <span class="punch"></span>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="widgets" id="widgets">
+  <canvas class="paper" aria-hidden="true"></canvas>
+  <div class="wrap widgets-grid">
+    <div class="feature-text">
+      <h2 data-i18n="widgets.h2">See your values without opening the app</h2>
+      <p data-i18n="widgets.p">Seven widgets for the home screen. One gathers several values at once. Another is a gauge that shows where the rate sits between the period’s low and high.</p>
+    </div>
+    <div class="tiles">
+      <img class="t-s" data-shot="w-gauge" src="/assets/en/w-gauge.webp" width="321" height="321" loading="lazy" alt="Gauge widget showing the rate inside its range" data-i18n-alt="alt.gauge">
+      <img class="t-s" data-shot="w-trend" src="/assets/en/w-trend.webp" width="321" height="321" loading="lazy" alt="Rate trend widget" data-i18n-alt="alt.trend">
+      <img class="t-m" data-shot="w-multi" src="/assets/en/w-multi.webp" width="681" height="320" loading="lazy" alt="Widget with the rate and two tracked values" data-i18n-alt="alt.multi">
+      <img class="t-m" data-shot="w-chart" src="/assets/en/w-chart.webp" width="678" height="320" loading="lazy" alt="Widget with the rate and its 7-day chart" data-i18n-alt="alt.chart">
+      <img class="t-m" data-shot="w-band" src="/assets/en/w-band.webp" width="681" height="320" loading="lazy" alt="Widget with the rate against its average" data-i18n-alt="alt.band">
+      <img class="t-s" data-shot="tile-scan" src="/assets/en/tile-scan.webp" width="520" height="520" loading="lazy" alt="Scan a price widget" data-i18n-alt="alt.tileScan">
+      <img class="t-s" data-shot="tile-rate" src="/assets/en/tile-rate.webp" width="520" height="520" loading="lazy" alt="Rate widget for euro to real" data-i18n-alt="alt.tileRate">
+      <img class="t-m" data-shot="tile-value" src="/assets/en/tile-value.webp" width="660" height="305" loading="lazy" alt="Widget with one tracked value" data-i18n-alt="alt.tileValue">
+    </div>
+  </div>
+</section>
+
+<section class="history" id="history">
+  <div class="wrap">
+    <div class="feature-text">
+      <h2 data-i18n="history.h2">Is today’s rate above or below average?</h2>
+      <p data-i18n="history.p">In the app, you drag across the chart to read any day, with the period’s low, average and high.</p>
+    </div>
+    <div class="readout">
+      <div class="readout-main">
+        <p class="readout-date" id="c-date"></p>
+        <p class="readout-rate" id="c-rate"><small>R$</small><span class="roll" id="c-rate-n"></span></p>
+        <p class="readout-sentence" id="c-sentence"></p>
+      </div>
+      <dl class="stats" id="c-stats"></dl>
+    </div>
+  </div>
+  <svg class="chart" id="chart" role="img" tabindex="0" preserveAspectRatio="none"></svg>
+  <div class="history-below"><div class="wrap"><p class="values-title" id="c-values-title"></p><ul class="values" id="c-values"></ul></div></div>
+</section>
+
+<section class="wrist wrap">
+  <canvas class="paper paper-side" aria-hidden="true"></canvas>
+  <div class="feature-text">
+    <h2 data-i18n="watch.h2">Your values on your wrist</h2>
+    <p data-i18n="watch.p">The Apple Watch app brings the same list, in the same order, and the converter. Three complications put the rate, one value or the trend on the watch face.</p>
+  </div>
+  <div class="wrist-stage">
+    <img class="watch watch-back" data-shot="watch-converter" src="/assets/en/watch-converter.webp" width="600" height="960" loading="lazy" alt="The Myntt converter on Apple Watch" data-i18n-alt="alt.watchConv">
+    <img class="watch watch-front" data-shot="watch-list" src="/assets/en/watch-list.webp" width="600" height="960" loading="lazy" alt="Myntt on Apple Watch, with one tracked value" data-i18n-alt="alt.watch">
+    <div class="comp comp-rect c-value" aria-hidden="true">
+      <p class="comp-top"><span><b>USD</b><i>›</i><b>BRL</b> <span data-fx="usd"></span></span><span class="comp-age" data-i18n="comp.age">4m ago</span></p>
+      <p class="comp-name" data-i18n="comp.salary">Salary</p>
+      <p class="comp-fig"><small>R$</small><span data-fx="salary"></span></p>
+    </div>
+    <div class="comp comp-rect c-rate" aria-hidden="true">
+      <p class="comp-top"><span><b>USD</b><i>›</i><b>BRL</b></span><span class="comp-age" data-i18n="comp.age">4m ago</span></p>
+      <p class="comp-fig"><small>R$</small><span data-fx="usd"></span></p>
+      <p class="comp-delta" data-fx="d1"></p>
+    </div>
+    <div class="comp comp-rect c-trend" aria-hidden="true">
+      <p class="comp-top"><span><b>USD</b><i>›</i><b>BRL</b></span><span class="comp-age" data-i18n="comp.age">4m ago</span></p>
+      <p class="comp-row"><span class="comp-fig"><small>R$</small><span data-fx="usd"></span></span><svg class="comp-spark" data-spark="7" viewBox="0 0 84 22" preserveAspectRatio="none"></svg></p>
+      <p class="comp-top"><span class="comp-age" data-i18n="comp.week">Last 7 days</span><span class="comp-delta" data-fx="d7"></span></p>
+    </div>
+    <div class="comp comp-circ c-circ" aria-hidden="true"><small>USD</small><b data-fx="usd2"></b><small>BRL</small></div>
+    <div class="comp comp-inline c-inline" aria-hidden="true"><b>USD</b><i>›</i><b>BRL</b> <span data-fx="usd"></span></div>
+  </div>
+</section>
+
+<section class="feature flip wrap alerts">
+  <div class="alert-cards">
+    <img data-shot="card-rates" src="/assets/en/card-rates.webp" width="660" height="297" loading="lazy" alt="Two rate alerts" data-i18n-alt="alt.alertRates">
+    <img data-shot="card-values" src="/assets/en/card-values.webp" width="660" height="359" loading="lazy" alt="Two value alerts" data-i18n-alt="alt.alertValues">
+  </div>
+  <div class="feature-text">
+    <h2 data-i18n="alerts.h2">Know when the rate hits your number</h2>
+    <p data-i18n="alerts.p">Name the rate you are waiting for. Myntt notifies you when it crosses, with the app closed.</p>
+  </div>
+</section>
+
+<section class="scanner" id="scanner">
+  <div class="wrap scan-grid">
+    <div class="feature-text">
+      <h2 data-i18n="scanner.h2">Point the camera, see the price in your currency</h2>
+      <p data-i18n="scanner.p">The price scanner reads the tag and shows the conversion on top of it. It works in the shop, with one hand.</p>
+      <p class="scan-hint" id="scan-hint" data-i18n="scanner.hint">Try it. Move the phone over the prices.</p>
+      <div class="scenes" role="group" aria-label="Scenes" data-i18n-aria="scene.label">
+        <button type="button" data-scene="0" aria-pressed="true" data-i18n="scene.shop">Shop</button>
+        <button type="button" data-scene="1" aria-pressed="false" data-i18n="scene.cafe">Coffee shop</button>
+        <button type="button" data-scene="2" aria-pressed="false" data-i18n="scene.market">Market</button>
+      </div>
+      <p class="pro-line"><span data-i18n="scanner.pro">The price scanner is part of</span><span class="lockup" role="img" aria-label="Myntt Pro"><svg viewBox="86 426 852 172" aria-hidden="true"><use href="#wordmark"/></svg><span class="pro" aria-hidden="true">PRO</span></span></p>
+    </div>
+    <div class="stage" id="stage" tabindex="0" role="button" data-i18n-aria="alt.stage" aria-label="A simulation of the price scanner over a shop shelf. Press Enter to take the photo when a price is in the reticle.">
+      <div class="stage-bg" id="stage-bg" aria-hidden="true"></div>
+      <div class="lens" id="lens" aria-hidden="true">
+        <div class="lens-screen">
+          <div class="lens-view" id="lens-view"></div>
+          <span class="cam-btn cam-x"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></svg></span>
+          <span class="cam-btn cam-q"><svg viewBox="0 0 24 24"><path d="M9 9.5a3 3 0 1 1 4.5 2.6c-.9.5-1.5 1.2-1.5 2.4M12 18v.01"/></svg></span>
+          <div class="callout" id="callout">
+            <span class="callout-cur"><img src="/assets/icons/flag-br.svg" alt="">BRL</span>
+            <span class="callout-val" id="callout-val"></span>
+            <span class="callout-src" id="callout-src"></span>
+          </div>
+          <div class="reticle"><i></i><i></i><i></i><i></i></div>
+          <span class="shutter"></span>
+          <div class="cam-bar">
+            <div class="cam-pair">
+              <span class="cam-cur"><img src="/assets/icons/flag-eu.svg" alt=""><span><b>EUR</b><small>Euro</small></span></span>
+              <span class="cam-swap"><svg viewBox="0 0 24 24"><path d="M5 9h13m0 0-3-3m3 3-3 3M19 15H6m0 0 3-3m-3 3 3 3"/></svg></span>
+              <span class="cam-cur"><img src="/assets/icons/flag-br.svg" alt=""><span><b>BRL</b><small data-i18n="cam.brl">Brazilian real</small></span></span>
+            </div>
+            <p class="cam-rate" id="cam-rate"></p>
+          </div>
+          <div class="flash"></div>
+        </div>
+      </div>
+      <div class="share" id="share" hidden>
+        <img id="share-img" alt="The photo you took, with the converted price" data-i18n-alt="share.alt">
+        <div class="share-body">
+          <h3 data-i18n="share.title">In the app, you share this photo</h3>
+          <p data-i18n="share.p">How about sharing Myntt on your social networks? The post is ready, you only publish it.</p>
+          <div class="share-actions">
+            <button type="button" class="btn btn-small" id="share-native" data-i18n="share.native" hidden>Share the photo</button>
+            <a class="chip-link" id="share-x" target="_blank" rel="noopener">X</a>
+            <a class="chip-link" id="share-th" target="_blank" rel="noopener">Threads</a>
+            <a class="chip-link" id="share-wa" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <button type="button" class="share-back" id="share-back" data-i18n="share.back">Take another</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans wrap" id="plans">
+  <div class="feature-text">
+    <h2><span data-i18n="plans.h2">Start with Myntt. Go further with</span> <span class="lockup" role="img" aria-label="Myntt Pro"><svg viewBox="86 426 852 172" aria-hidden="true"><use href="#wordmark"/></svg><span class="pro" aria-hidden="true">PRO</span></span></h2>
+    <p data-i18n="plans.free">The converter, tracked values, rate history and two widgets are part of Myntt from day one.</p>
+  </div>
+  <div class="pro-panel">
+    <canvas class="paper paper-corner" aria-hidden="true"></canvas>
+    <div class="sticker pro-sticker" data-sticker="rosette.cash" aria-hidden="true"></div>
+    <div class="pro-head">
+      <h3><span class="lockup" role="img" aria-label="Myntt Pro"><svg viewBox="86 426 852 172" aria-hidden="true"><use href="#wordmark"/></svg><span class="pro" aria-hidden="true">PRO</span></span></h3>
+      <p data-i18n="plans.lead">Six more features, for people who follow the rate closely.</p>
+    </div>
+    <div class="pro-grid">
+      <article class="pro-card">
+        <div class="pro-vis v1" aria-hidden="true"><img src="/assets/shop.webp" alt="" loading="lazy"><span class="vis-chip"><small>R$</small><span data-fx="tag"></span></span></div>
+        <h4 data-i18n="plans.p1">Price scanner</h4>
+        <p data-i18n="plans.p1d">Point the camera at a tag. The conversion shows up on it.</p>
+      </article>
+      <article class="pro-card">
+        <div class="pro-vis v2" aria-hidden="true"><img data-shot="card-rates" src="/assets/en/card-rates.webp" alt="" loading="lazy"></div>
+        <h4 data-i18n="plans.p2">Rate alerts</h4>
+        <p data-i18n="plans.p2d">Name the rate you are waiting for. Myntt notifies you when it crosses.</p>
+      </article>
+      <article class="pro-card">
+        <div class="pro-vis v3" aria-hidden="true"><img data-shot="w-gauge" src="/assets/en/w-gauge.webp" alt="" loading="lazy"><img data-shot="w-trend" src="/assets/en/w-trend.webp" alt="" loading="lazy"></div>
+        <h4 data-i18n="plans.p3">Every widget</h4>
+        <p data-i18n="plans.p3d">All your values and the rate charts, on the home screen.</p>
+      </article>
+      <article class="pro-card">
+        <div class="pro-vis v4" aria-hidden="true"><img data-shot="watch-list" src="/assets/en/watch-list.webp" alt="" loading="lazy"></div>
+        <h4 data-i18n="plans.p4">Apple Watch app</h4>
+        <p data-i18n="plans.p4d">Your values on your wrist, and on the watch face.</p>
+      </article>
+      <article class="pro-card">
+        <div class="pro-vis v5" aria-hidden="true"><svg class="vis-chart" data-spark="30" data-area viewBox="0 0 300 120" preserveAspectRatio="none"></svg><span class="vis-chip vis-chip-tl"><small>R$</small><span data-fx="usd"></span></span></div>
+        <h4 data-i18n="plans.p5">Today’s rate</h4>
+        <p data-i18n="plans.p5d">The day’s chart, with a new rate every 15 minutes.</p>
+      </article>
+      <article class="pro-card">
+        <div class="pro-vis v6" aria-hidden="true"><span class="vis-pair"><b>BTC</b><i>›</i><b>BRL</b></span><span class="vis-pair"><b>ETH</b><i>›</i><b>USD</b></span><span class="vis-pair"><b>SOL</b><i>›</i><b>EUR</b></span></div>
+        <h4 data-i18n="plans.p6">Crypto in the converter</h4>
+        <p data-i18n="plans.p6d">Bitcoin, Ether and the rest, tracked like any value.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="maker wrap">
+  <h2 data-i18n="maker.h2">Made by one person</h2>
+  <p data-i18n="maker.p">Myntt has no ads and never will. It shows the age of every rate, works offline with the last one it received and speaks eight languages.</p>
+</section>
+
+<section class="close" id="get">
+  <canvas class="paper paper-up" aria-hidden="true"></canvas>
+  <div class="wrap close-copy">
+    <h2 data-i18n="close.h2">Be the first to know when Myntt launches</h2>
+    <form class="wait" data-wait="close" novalidate>
+      <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="sr" for="w2" data-i18n="wait.label">Your email</label>
+      <input id="w2" type="email" name="email" required autocomplete="email" placeholder="you@email.com" data-i18n-ph="wait.ph">
+      <button class="btn" type="submit" data-i18n="wait.cta">Tell me at launch</button>
+      <p class="wait-msg" role="status" data-i18n="wait.promise">One email on launch day, and that is all.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p data-i18n="foot.line">Myntt does not move money. It only shows what your values are worth.</p>
+  <nav aria-label="Rodapé">
+    <a href="https://myntt-api.onrender.com/privacy.html" data-i18n="foot.privacy">Privacy</a>
+    <a href="https://myntt-api.onrender.com/support.html" data-i18n="foot.support">Support</a>
+    <span>© 2026 Myntt</span>
+  </nav>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="wordmark"><path fill="#F1F0EA" transform="translate(88.40 592.24) scale(0.23326 -0.23326)" d="M665 0V248Q665 294 668.5 342.5Q672 391 676.0 424.0Q680 457 681 466H677L550 0H377L249 465H245Q246 456 250.5 423.5Q255 391 259.0 342.5Q263 294 263 248V0H60V688H372L476 291H480L583 688H884V0Z"/><path fill="#F1F0EA" transform="translate(285.27 592.24) scale(0.23326 -0.23326)" d="M501 0H280V267L7 688H261L393 459H397L529 688H770L501 267Z"/><path fill="#F1F0EA" transform="translate(443.42 592.24) scale(0.23326 -0.23326)" d="M566 0 277 334V0H74V688H267L556 349V688H759V0Z"/><path fill="#4DD1A5" transform="translate(614.40 592.24) scale(0.23326 -0.23326)" d="M470 512V0H249V512H23V688H695V512Z"/><path fill="#4DD1A5" transform="translate(759.49 592.24) scale(0.23326 -0.23326)" d="M470 512V0H249V512H23V688H695V512Z"/></g>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#4DD1A5" stroke-width="1.3"/>
+    </pattern>
+    <linearGradient id="fadeg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#fadeg)"/></mask>
+  </defs>
+</svg>
+
+<script src="/app.js?v=34" defer></script>
+<!-- Cloudflare Web Analytics: cookieless page views (owner, 2026-12-14). The token is public by design. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b46e451961cf44d2a56e5841a088f1de"}'></script>
+</body>
+</html>
